@@ -1,0 +1,4 @@
+spawner:
+  ros__parameters:
+    spawn_frequency : 2.0
+    catch_closest_first : False 

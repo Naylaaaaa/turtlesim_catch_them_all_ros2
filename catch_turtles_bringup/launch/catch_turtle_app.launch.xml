@@ -1,0 +1,13 @@
+<launch>
+
+    <node pkg="turtlesim_catch_them_all" exec="controller"/>
+
+    <node pkg="turtlesim_catch_them_all" exec="spawner"/>
+    
+    
+    
+    
+
+
+    <node pkg="turtlesim" exec="turtlesim_node"/>
+</launch> 
