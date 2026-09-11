@@ -19,13 +19,6 @@ A ROS2 project where a hunter turtle chases and catches other turtles in the Tur
 | `catch_turtles_bringup` | Launch files |
 | `my_robot_bringup` | Additional launch files |
 
-## What I Learned
-
-- ROS2 nodes, topics, publishers, subscribers
-- Custom messages and services
-- Launch files
-- PD control for trajectory tracking
-- Service clients and servers
 
 ## How to Run
 
